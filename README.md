@@ -1,4 +1,4 @@
-# Inkwell — MERN Blogging Platform
+# Inkwell MERN Blogging Platform
 
 A full-featured, lightweight blogging platform built with the **MERN stack** (MongoDB, Express, React, Node.js). Inkwell provides a clean editorial reading experience where users can create, edit, publish, and discover blog posts with rich interactions.
 
